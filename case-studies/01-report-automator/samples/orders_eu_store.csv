@@ -1,0 +1,59 @@
+Order ID;Date;Customer;Category;Region;Amount;Qty
+ so-1050 ;10.01.2026;Granite Works;Services;West;420,79;7 
+SO-9002;26.01.2026;Fjord Design; Software;west;N/A;10 
+SO-1013;21.01.2026;  Fjord Design;ELECTRONICS  ;East ; 946,32; 7
+SO-1034 ; 14.01.2026;Delta Logistics;Services;south;1.883,95;10
+so-1018;30.01.2026;Juniper Books; FURNITURE; South;1733,19;16
+ SO-1048;16.01.2026;Harbor Studio  ;ELECTRONICS;  West;2.380,69;2
+SO-1033;31.01.2026;  Iris Clinic;  Electronics ;  East;1.398,26;20 
+SO-1036; 08.01.2026;  BRIGHTSIDE LTD;Furniture  ;  North;1557,21 ;18 
+ SO-1049 ;06.01.2026;granite works  ;  OFFICE SUPPLIES;west;710,21;15
+so-1046  ;08.01.2026;  BRIGHTSIDE LTD ;SOFTWARE;north ; 147,61;18
+SO-9001  ;31.02.2026;DELTA LOGISTICS; Office Supplies; West;1.165,71;8
+SO-1031;08.01.2026;ACME CORP;ELECTRONICS;North;239,53 ;16
+SO-1006;25.01.2026;Café Lumière;Software  ;  EAST;743,42;5
+so-1020;24.01.2026; Iris Clinic;services;EAST ;1.973,25 ;19
+SO-1035;13.01.2026;FJORD  DESIGN;  SOFTWARE;WEST; 332,2; 8
+  SO-1007;07.01.2026;Fjord Design;Office  Supplies;NORTH;1010,95;4
+SO-1024; 20.01.2026;Harbor Studio;Services;east;1.465,24;1 
+SO-1026;04.01.2026;Evergreen Foods;Software;South ;1.204,40;1
+so-1029  ;25.01.2026;Café Lumière;services  ;  North;1.585,09; 11
+ SO-1008  ;12.01.2026;Fjord  Design;Services ;  EAST;2130,83 ;2
+  so-1021;14.01.2026;Juniper Books;  Software;East ;589,93;5
+SO-1005 ;14.01.2026;Delta Logistics;SOFTWARE;East  ;2.136,87; 1
+SO-1014; 22.01.2026;EVERGREEN FOODS;office  supplies;south;1.415,21;8
+SO-1001  ;21.01.2026;Brightside Ltd;Office Supplies;East; 656,96;8
+SO-1039;08.01.2026;  Evergreen Foods;SOFTWARE;  South;1.428,56;5
+SO-1043 ;22.01.2026;Brightside Ltd;Office  Supplies;West;1.923,96;11
+SO-1003;02.01.2026;  Acme Corp;  OFFICE  SUPPLIES;SOUTH;624,90;17
+SO-1028  ;28.01.2026;EVERGREEN FOODS;  Services;South;415,65;12
+so-9003;22.01.2026; JUNIPER BOOKS;services ;NORTH  ;2.305,14;-3
+ SO-1002;05.01.2026;BRIGHTSIDE LTD;Services ;North;1562,94; 14
+SO-1045;15.01.2026;  Café Lumière;Software;South  ;745,18;15
+SO-1004;20.01.2026;ACME CORP;SERVICES;South;1.892,0; 18
+so-1012;03.01.2026; Delta Logistics;Office Supplies;West;743,69 ; 15
+  SO-1040; 24.01.2026;JUNIPER  BOOKS ;SERVICES ;West ;652,00;16 
+  SO-1009;24.01.2026; Harbor Studio  ;Services;North;2.432,74;13
+;;  ;;;;  
+  SO-1023;05.01.2026;Café Lumière;SOFTWARE;North; 1.023,64;13 
+so-1011;23.01.2026;Brightside Ltd;Office Supplies ;south;2041,55;10
+so-1030;16.01.2026;acme corp  ;  Office Supplies; east ;2.318,51;10 
+SO-1041  ; 26.01.2026;GRANITE WORKS; ELECTRONICS;North;269,09;14 
+  ;;;  ;;  ;  
+SO-1017;26.01.2026;Fjord Design; SOFTWARE;  East  ;188,50;7
+  SO-1033  ;31.01.2026 ;Iris Clinic;Electronics;east  ;1.398,26; 20
+ so-1044  ;26.01.2026;Brightside Ltd; Electronics;South;513,62;18
+ SO-1042 ;12.01.2026;GRANITE WORKS  ;  Software;West  ;2.279,49;2
+so-1036;08.01.2026;Brightside Ltd  ;Furniture; North;1.557,21;18
+so-1032;27.01.2026;brightside ltd ;Services;SOUTH ;351,57; 16
+  SO-1016;08.01.2026 ;Fjord Design; Office  Supplies  ;South;2.169,3;2 
+SO-1037  ;08.01.2026;Juniper Books  ;Electronics;North ;201,10 ; 2
+SO-1025;22.01.2026;BRIGHTSIDE LTD;Services;EAST ;2.029,83 ;11
+SO-1015;06.01.2026;Harbor Studio ;software;  east;2440,85;18 
+SO-1022  ;17.01.2026;HARBOR STUDIO; office supplies;NORTH; 2.272,32;4
+ so-1013; 21.01.2026;Fjord Design;  Electronics;East  ;946,32;7
+so-1010 ;03.01.2026;Iris Clinic  ; FURNITURE;East;1.528,49 ;7
+so-1019 ;13.01.2026; Harbor Studio;Electronics ;  EAST;381,03; 8
+SO-1027;31.01.2026;Evergreen Foods ;Services  ;south;1.345,85;4
+SO-1047;27.01.2026;ACME CORP ;Office Supplies; south;450,97;14
+so-1038;08.01.2026;  Brightside Ltd  ;Office  Supplies;East;200,74; 17

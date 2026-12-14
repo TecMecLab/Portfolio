@@ -1,0 +1,59 @@
+﻿Order Date,Order #,Client Name,Product Group,Region,Total ($),Quantity
+2/5/2026,SO-2039,Brightside  Ltd,Electronics,East ,$603.88,7
+01/24/2026,so-2040 ,  Acme Corp,Office Supplies  ,  South, $1260.54,20
+ 2026-01-19,SO-9013,Acme  Corp,SOFTWARE ,WEST ," $1,107.00",many
+02/12/2026,SO-2047,evergreen foods, Electronics, East,"2,022.53",17
+2/13/2026,  SO-2045 ,CAFÉ LUMIÈRE,SOFTWARE,  East ,"$1,994.84",15
+2026-01-25, SO-2003,Acme  Corp,SERVICES,  North,"2,246.74",6 
+2026-01-23, so-2010,Fjord Design ,OFFICE SUPPLIES,South,$ 983.69,10
+2026-02-14,  SO-2038  ,Café Lumière,Office  Supplies,east , $1366.22, 20
+01/21/2026, SO-2043, Granite Works, Electronics,south, 2122.92,17
+1/21/2026,SO-2009,Brightside  Ltd,Services ,South,"$ 1,341.14",9
+2026-02-10,  so-2006,Juniper Books,  services ,east," 2,465.27",9
+2026-02-11,  SO-2029,  Fjord Design,  Furniture, west  ,"1,604.14 ",17
+2026-01-22,SO-2028,  Evergreen Foods,  electronics,East ,115.28 ,4
+1/31/2026,  SO-2013,Brightside Ltd,Office Supplies,South  ,$728.94, 10
+02/11/2026, SO-2031,Acme Corp,services,SOUTH ,969.78, 14
+2/13/2026,SO-2044 ,Acme  Corp,services,South,2420.09, 4
+ 1/18/2026,so-2002, Acme Corp  ,SERVICES , west,"1,333.19 ",17
+2026-01-19, SO-2032,  Fjord Design,Services,East,"$ 1,754.03 ",4
+2/3/2026,  SO-2008, HARBOR STUDIO ,Furniture, North , 39.41,15
+,,,  ,,,  
+ 2/15/2026,SO-2048, Delta Logistics ,Furniture,  West  ,$218.11,10
+01/19/2026,so-2004, Juniper Books, Office Supplies  , South,"$1,073.47",4
+02/02/2026,so-2001, Delta  Logistics  ,Office Supplies,North ,"1,975.77 ",11
+2026-01-22,SO-2030  ,granite works,Services,South  ,$682.73,2
+2026-01-22 ,SO-2030,Granite Works,SERVICES ,South,682.73,2
+ 1/22/2026,SO-2018, BRIGHTSIDE  LTD  ,Electronics,NORTH,"$2,202.84",12 
+01/17/2026,SO-2016,  Acme Corp  ,  Furniture, South  ,"$1,685.15", 9
+ 1/25/2026,SO-2017 ,Harbor  Studio,services ,west  ,"$ 1,485.38",1
+1/17/2026,so-2020,Fjord Design,  Electronics ,SOUTH ,"$1,763.32",4
+2/6/2026,so-2025,  Evergreen Foods,Electronics,  South , $77.03,7
+2026-01-28,  SO-2007, fjord design,Electronics,East,"1,052.52",5
+01/24/2026,SO-2019  ,GRANITE WORKS,  Electronics ,  North,$ 823.08, 12
+ 2026-02-08,  SO-2024, ACME CORP,Software ,SOUTH,538.16, 15
+2026-01-19, SO-2041,  HARBOR STUDIO ,Software,South,$1898.10, 13
+01/25/2026,SO-2022,Café Lumière,  Software ,north,$485.18,11
+2026-01-28 ,SO-2014 ,Fjord Design,  Electronics,east,"$ 1,339.89",16
+2026-01-30 ,SO-2049  ,  Evergreen Foods,Furniture,East,"$2,356.01 ",18
+2026-01-28 , so-9012,  Juniper  Books ,SOFTWARE,East,TBD,14
+2026-02-10,so-2006  ,juniper books,Services,EAST,"2,465.27", 9
+2/9/2026, SO-2026,fjord  design,furniture, North ,"$ 2,042.22 ",9
+2026-02-15,SO-2042,Granite Works, Electronics,South,1734.81,1
+2026-01-26,SO-2035, Juniper Books,Services,East ,"1,079.50",18 
+2/6/2026 ,SO-2027,IRIS CLINIC, SOFTWARE,East  ,"$2,477.15",1
+ 1/25/2026, so-2011,Harbor  Studio ,  Services,East,"$1,618.47",17
+2/3/2026 ,so-2033,Iris  Clinic,Furniture  , west,870.06,13 
+13/45/2026,SO-9011,Evergreen Foods,SOFTWARE,South,$377.23,14
+2026-01-20,SO-2050,Café Lumière, Electronics ,South  ,"$1,019.10",5
+2026-01-15, SO-2012  ,iris clinic,  Furniture,North  ,"2,476.34",5
+2026-01-31 ,SO-2015,Acme Corp, Office Supplies,West ," 2,189.08",9
+02/02/2026,  so-2034 ,IRIS CLINIC,electronics,SOUTH," $1,117.17",13
+ 2/6/2026,SO-2021, iris clinic , Software,SOUTH," $2,441.83",8
+ 02/11/2026,SO-2046 , Iris Clinic,SOFTWARE ,SOUTH ,"1,964.44",16
+,  ,  ,  ,  ,  ,
+1/30/2026,  SO-2005  ,  JUNIPER BOOKS  , Services,North ,$1638.67,3
+2/10/2026,SO-2023, Delta Logistics  ,furniture,south,"$2,079.05",4
+2026-01-15,  SO-2036  ,  EVERGREEN FOODS,  Furniture,South  ,"$1,141.92",19 
+2/4/2026,SO-2037  ,  Harbor Studio  ,software  ,  West,1786.11,7
+01/17/2026 ,SO-2016, acme corp,Furniture,South,1685.15,9
