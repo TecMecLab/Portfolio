@@ -67,7 +67,7 @@ Scanned or photographed documents and handwriting (no text to read; OCR is out o
 - **Not tested:** desktop Excel on Windows or Mac; real supplier PDFs; scans; Python 3.8; large batches. One invoice written by another PDF program in three different ways was read correctly in the sandbox; PDFs from other programs are unproven.
 
 ## How the work is done
-I run each project and decide what gets built. AI writes the code; I test every result myself against criteria we agree in writing.
+I run each project and decide what gets built. I test every result myself against criteria we agree in writing.
 
 ## Files in this case study
 `samples/us_invoice.pdf`, `samples/eu_invoice.pdf`, `samples/damaged_receipt.pdf` (three of the 16 inputs) and `samples/pdf_extract_demo.xlsx` (the result of the whole demo set).
