@@ -60,7 +60,7 @@ Pages that need JavaScript to show their data, pages behind a login, and sites w
 - **Not tested:** a live site with a real `robots.txt` (the practice site has none; this path is tested only on the local test server); all 50 pages of the practice site; sites with JavaScript; desktop Excel on Windows or Mac; any real client site. Time saved is not claimed.
 
 ## How the work is done
-I run each project and decide what gets built. AI writes the code; I test every result myself against criteria we agree in writing.
+I run each project and decide what gets built. I test every result myself against criteria we agree in writing.
 
 ## Files in this case study
 `samples/shop-page1.html`, `samples/shop-page2.html`, `samples/shop-page3.html` (the three input pages; GitHub shows their source, download one to open it in a browser), `samples/demo-shop.xlsx` (the result) and `samples/books-practice-site.xlsx` (the practice-site run).
