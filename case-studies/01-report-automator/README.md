@@ -54,7 +54,7 @@ One currency per report (no conversion). Excel macros, pivot tables and live das
 - **Not tested:** desktop Excel on Windows or Mac, large files, any real client file. Time saved is not claimed: it depends on how you do the job today.
 
 ## How the work is done
-I run each project and decide what gets built. AI writes the code; I test every result myself against criteria we agree in writing.
+I run each project and decide what gets built. I test every result myself against criteria we agree in writing.
 
 ## Files in this case study
 `samples/orders_eu_store.csv`, `samples/orders_us_store.csv`, `samples/orders_web_shop.xlsx` (the inputs) and `samples/report.xlsx` (the result).
