@@ -6,7 +6,7 @@ I build small scripts that turn manual spreadsheet work into one click:
 3. PDF invoices and price lists -> an Excel table with an accuracy report (text-based PDFs, not scans)
 
 **Every demo here uses synthetic data or a public practice site built for testing.** No client names, no real documents, no invented reviews. Accuracy figures on demo data are not a promise for your files.
-**Questions or a task? Leave a comment or message on the channel where you found this, or open a Discussion here. Please don't post files or private data here: I'll reply and move the details to a private message.
+Questions or a task? Leave a comment or message on the channel where you found this, or open a Discussion here. Please don't post files or private data here: I'll reply and move the details to a private message.
 
 ## Case studies
 | # | Demo | Status |
